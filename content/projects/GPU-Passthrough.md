@@ -1,7 +1,7 @@
 ---
 title: "Passing Through an Intel GPU on Proxmox"
 date: 2026-07-17
-draft: true
+draft: false
 tags: ["homelab", "proxmox", "jellyfin", "gpu", "docker", "linux"]
 description: "Getting hardware transcoding working on Jellyfin after moving from an NVIDIA card to an Intel Arc A770, and what it took to fix OpenCL initialization failures along the way."
 cover:
