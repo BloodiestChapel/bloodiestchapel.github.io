@@ -32,7 +32,7 @@ Software developer and infrastructure engineer with a B.S. in Computer Science a
 
 ### Datacenter Technician III/Second-In-Command · Microsoft via TEKsystems — Fairwater Datacenter
 
-*2025 – Present*
+*Dec 2025 – Jun 2026*
 
 - Provision and deploy GPU servers at hyperscale, configuring hardware and validating functionality within rapid-deployment SLAs.
 - Manage structured copper and fiber cabling across large production datacenter footprints, maintaining compliance with cabling standards.
@@ -88,6 +88,14 @@ Software developer and infrastructure engineer with a B.S. in Computer Science a
 *FreeCAD · SolidWorks controls · FDM printing*
 
 - Designed and printed functional hardware components (Ethernet jack mounts, cable tie-downs, PCIe adapters, custom rack brackets) using FreeCAD, applying engineering design principles to real infrastructure needs.
+
+### Local AI Server
+
+*NVIDIA T400 4GB · Ollama · Open WebUI*
+
+- Deployed a dedicated local inference server running Ollama with an Open WebUI front end, backed by an NVIDIA T400 4GB GPU.
+- Benchmarked multiple 7B-class models (mistral:7b currently leading) against logged tokens/sec and VRAM utilization to identify the best fit for the T400's 4GB frame buffer and lack of Tensor cores. 
+- Evaluating RAG and MCP tool integration to extend beyond a standalone chat interface.
 
 ---
 
