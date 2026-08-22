@@ -1,5 +1,5 @@
 ---
-title: "Starting on my IaC Journey"
+title: "Starting On My IaC Journey"
 date: 2026-08-21
 draft: false
 tags: ["homelab", "IaC", "opentofu", "Ansible", "docker", "linux"]
