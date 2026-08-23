@@ -20,7 +20,7 @@ Software developer and infrastructure engineer with a B.S. in Computer Science a
 
 **Languages:** Python, Java, C++, JavaScript, C#, PHP, MySQL, HTML/CSS, Visual Basic
 
-**DevOps & Infra:** Docker, Proxmox, Linux (Debian/Ubuntu), TrueNAS, Traefik, OPNsense, VLANs, VPNs
+**DevOps & Infra:** Docker, Proxmox, Linux (Debian/Ubuntu), TrueNAS, Traefik, OPNsense, VLANs, VPNs, AD/GPO
 
 **Tools & Platforms:** Git/GitHub, VS Code, ServiceNow, Portainer, Pi-hole, Home Assistant, Plex/Jellyfin
 
@@ -43,16 +43,18 @@ Software developer and infrastructure engineer with a B.S. in Computer Science a
 
 ### Technical Support Admin II · Advocate Condell Medical Center
 
-*2022 – 2025*
+*Aug 2022 – Nov 2025*
 
 - Diagnosed and resolved hardware, software, and network incidents across a 1,000+ endpoint clinical environment, minimizing downtime in patient-care settings.
+- Administered Active Directory: managed OU structure/placement, assigned and troubleshot Group Policy Objects via security groups (power management, Office 365 provisioning, etc.), and handled full account lifecycle for onboarding/offboarding.
+- Wrote PowerShell scripts to audit inventory drift, identifying gaps between expected and actual endpoint counts across the environment.
 - Led incident response during the CrowdStrike global outage, recovering hundreds of systems; team was first in the Advocate region to achieve full resolution.
 - Managed tickets end-to-end in ServiceNow, documenting resolutions and contributing to a growing knowledge base for recurring issues.
 - Partnered with cross-functional teams to escalate and track complex infrastructure problems through to root-cause resolution.
 
 ### Repair Technician & Web Developer · All In One Repair
 
-*2021 – 2022*
+*May 2021 – Aug 2022*
 
 - Diagnosed and repaired phones, laptops, and desktops with a 90%+ on-time success rate, translating technical findings into clear customer communication.
 - Built and customized the company's customer-facing website using HTML and CSS, improving online presence and lead intake.
