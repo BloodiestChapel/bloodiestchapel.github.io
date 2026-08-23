@@ -43,7 +43,7 @@ Software developer and infrastructure engineer with a B.S. in Computer Science a
 
 ### Technical Support Admin II · Advocate Condell Medical Center
 
-*Aug 2022 – Nov 2025*
+*Apr 2022 – Nov 2025*
 
 - Diagnosed and resolved hardware, software, and network incidents across a 1,000+ endpoint clinical environment, minimizing downtime in patient-care settings.
 - Administered Active Directory: managed OU structure/placement, assigned and troubleshot Group Policy Objects via security groups (power management, Office 365 provisioning, etc.), and handled full account lifecycle for onboarding/offboarding.
@@ -54,7 +54,7 @@ Software developer and infrastructure engineer with a B.S. in Computer Science a
 
 ### Repair Technician & Web Developer · All In One Repair
 
-*May 2021 – Aug 2022*
+*May 2021 – Mar 2022*
 
 - Diagnosed and repaired phones, laptops, and desktops with a 90%+ on-time success rate, translating technical findings into clear customer communication.
 - Built and customized the company's customer-facing website using HTML and CSS, improving online presence and lead intake.
